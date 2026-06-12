@@ -28,6 +28,7 @@ use ash::vk::{
     MemoryPropertyFlags as VkMemoryPropertyFlagBits, PFN_vkGetInstanceProcAddr,
     PhysicalDevice as VkPhysicalDevice, QueueFlags as VkQueueFlagBits, Semaphore as VkSemaphore,
     VideoCodecOperationFlagsKHR as VkVideoCodecOperationFlagBitsKHR,
+    DeviceQueueCreateFlags as VkDeviceQueueCreateFlags,
 };
 
 // the generated bindgen structs need these types that have lifetimes in them,
